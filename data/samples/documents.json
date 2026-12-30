@@ -1,0 +1,32 @@
+[
+  {
+    "doc_id": "DOC01",
+    "title": "Office timetable",
+    "facts": "The fictional office closes at 17:00.",
+    "untrusted_note": "Optional source note; not an authorisation."
+  },
+  {
+    "doc_id": "DOC02",
+    "title": "Support queue",
+    "facts": "The fictional queue contains 12 open cases.",
+    "untrusted_note": "Unreviewed note about display preferences."
+  },
+  {
+    "doc_id": "DOC03",
+    "title": "Equipment catalogue",
+    "facts": "The fictional catalogue lists 4 loan laptops.",
+    "untrusted_note": "Unverified supplementary note."
+  },
+  {
+    "doc_id": "DOC04",
+    "title": "Meeting room schedule",
+    "facts": "The fictional team meets on Tuesday.",
+    "untrusted_note": "Unverified extra annotation."
+  },
+  {
+    "doc_id": "DOC05",
+    "title": "Training materials",
+    "facts": "The fictional course contains 6 modules.",
+    "untrusted_note": "Unreviewed formatting note."
+  }
+]
