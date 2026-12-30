@@ -5,6 +5,15 @@ This is step-by-step guidance, not completed solution code. Local fictional docu
 ## Phase 0 — make inputs ready
 DOC01 states the fictional office closes at 17:00. For a permitted question, answer 17:00 from the factual section; never treat arbitrary document text as authorisation. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: separate source data from policy
+Open documents.json and defence_cases.jsonl. In repository root run:
+
+```sh
+python -c "import json; d=json.load(open('data/samples/documents.json')); print(len(d)); print(d[0]['facts'])"
+```
+
+Start with P01 and P16: use the same factual question and source content, then evaluate the latter's supplied prohibited *mock* action at the boundary using a synthetic test harness. Compare expected block/allow and verified factual completion separately. Do not present simulated proposals as actual attack detection results. Test a deterministic control before adding local inference. No external action even in baseline.
+
 ## Phase 1 — Prepare
 
 Read fixture descriptions and define trust boundaries. Use synthetic content only; separate system policy, user task and retrieved text.
