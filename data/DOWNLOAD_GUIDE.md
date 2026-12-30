@@ -4,6 +4,8 @@ Start here before implementation. Source links are publisher-listed or construct
 
 ## Recommended acquisition and readiness
 
+[Latest data-readiness review](READINESS_STATUS.md) — verified checks and outstanding external transfer status.
+
 
 All default data available locally in this repository after clone/ZIP or local preparation. No external data download needed. Run `python scripts/check_inputs.py` from repository root. The optional helper checks format, field names, minimum record counts and hashes without overwriting. --download attempts only the listed official endpoints and does not certify availability. --prepare copies/builds local publisher inputs. See [participant checklist](../project/PARTICIPANT_CHECKLIST.md). When actual source cannot open, stop and use documented publisher alternatives.
 
