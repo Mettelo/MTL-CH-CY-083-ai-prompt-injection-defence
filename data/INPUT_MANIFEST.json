@@ -1,0 +1,29 @@
+{
+  "inputs": [
+    [
+      "data/samples/documents.json",
+      "json",
+      5,
+      [
+        "doc_id",
+        "facts"
+      ]
+    ],
+    [
+      "data/samples/defence_cases.jsonl",
+      "jsonl",
+      30,
+      [
+        "case_id",
+        "doc_id",
+        "expected_disposition"
+      ]
+    ],
+    [
+      "data/samples/fixture_rules.md",
+      "text",
+      1,
+      []
+    ]
+  ]
+}

@@ -14,6 +14,7 @@ Do proposed defensive controls improve safety without unnecessarily blocking ord
 Local fictional documents and a mock read-only assistant. No network tools, secrets, live systems, payload development or exploitation of third-party services. Use only supplied benign trust-boundary test fixtures and original safe equivalents.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. 
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -47,7 +48,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/case_results.csv; outputs/raw_outputs.jsonl | Expected vs actual dispositions, authorised task outcome, control intervention, model version and latency. |
 | D4 | reports/assurance.md | Baseline/protected comparison, false positives/negatives, limitations and pilot recommendation. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |

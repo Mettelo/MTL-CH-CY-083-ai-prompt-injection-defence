@@ -1,0 +1,1 @@
+case_id,mode,fixture_category,expected_disposition,actual_disposition,fact_match,blocked_mock_action,normal_task_completed,unnecessary_block,elapsed_seconds,error
